@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gemini AI Chatbot</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="chatbot-container">
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="header-content">
+        <div class="bot-avatar">
+          <i class="fas fa-robot"></i>
+        </div>
+        <div class="header-info">
+          <h1>Chat with Gemini</h1>
+          <div class="status-indicator">
+            <span class="status-dot"></span>
+            <span class="status-text">Online</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-menu">
+        <button class="menu-btn">
+          <i class="fas fa-ellipsis-v"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Chat Box -->
+    <div id="chat-box" class="chat-box"></div>
+
+    <!-- Form -->
+    <form id="chat-form" class="chat-form">
+      <div class="input-wrapper">
+        <div class="input-icons-left">
+          <button type="button" class="icon-btn" title="Attachment">
+            <i class="fas fa-paperclip"></i>
+          </button>
+          <button type="button" class="icon-btn" title="Emoji">
+            <i class="fas fa-smile"></i>
+          </button>
+        </div>
+        <input 
+          type="text" 
+          id="user-input" 
+          placeholder="Enter your message..." 
+          autocomplete="off" 
+          required 
+        />
+        <button type="submit" class="send-btn">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
